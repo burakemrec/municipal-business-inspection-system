@@ -1,0 +1,13 @@
+spring:
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration
+      - org.springframework.boot.security.autoconfigure.UserDetailsServiceAutoConfiguration
+
+logging:
+  level:
+    root: WARN
+
+security:
+  jwt:
+    secret: test_secret_with_at_least_32_characters

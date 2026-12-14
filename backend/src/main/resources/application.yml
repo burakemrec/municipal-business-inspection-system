@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: municipality-inspection
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+security:
+  jwt:
+    secret: ${JWT_SECRET}
+    issuer: https://municipality-inspection.local
+    access-token-minutes: 15
+    refresh-token-days: 7
+
+app:
+  ai:
+    provider: ${AI_PROVIDER:DETERMINISTIC}
+    api-key: ${AI_API_KEY:}
+    base-url: ${AI_BASE_URL:https://openrouter.ai/api/v1}
+    model: ${AI_MODEL:openrouter/free}
+    timeout-seconds: ${AI_TIMEOUT_SECONDS:10}
+
+springdoc:
+  api-docs:
+    enabled: ${SPRINGDOC_API_DOCS_ENABLED:true}
+  swagger-ui:
+    enabled: ${SWAGGER_UI_ENABLED:true}
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha

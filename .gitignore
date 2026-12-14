@@ -1,0 +1,41 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Java / Maven
+target/
+*.class
+.mvn/timing.properties
+
+# Frontend
+node_modules/
+dist/
+coverage/
+
+# IDE and operating system
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs and temporary files
+*.log
+tmp/
+*.tmp
+
+# Private coursework and generated presentation/document artifacts
+docs/reports/
+docs/ROADMAP.md
+docs/SESSION_HANDOFF.md
+docs/LEARNING.md
+docs/STAJ_*
+docs/PROJE_BASTAN_SONA_OGRENME_RAPORU.md
+*Staj_Defteri*
+document_build/
+presentation_assets/
+presentation_assets_hd/
+presentation_build/
+presentation_output/
